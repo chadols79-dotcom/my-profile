@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- [수정] 브라우저 탭 제목과 검색·공유용 설명 -->
-  <title>홍길동 | 프로필</title>
-  <meta name="description" content="홍길동의 디지털 명함입니다. 하는 일과 연락처를 확인하세요.">
+  <title>Ryan Lee | 프로필</title>
+  <meta name="description" content="CFD 투자자 Ryan Lee의 디지털 명함입니다. 하는 일과 연락처를 확인하세요.">
   <style>
     :root {
       color-scheme: light dark;
@@ -83,7 +83,7 @@
       list-style: none;
       padding: 0;
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 14px;
     }
     .cards li {
@@ -92,24 +92,20 @@
       border-radius: 14px;
       padding: 24px;
     }
-    h3 { font-size: 1.1rem; margin-bottom: 8px; }
-    .cards p { color: var(--muted); }
-
-    @media (max-width: 680px) {
-      .cards { grid-template-columns: 1fr; }
-    }
+    h3 { font-size: 1.1rem; }
+    .cards p { margin-top: 8px; color: var(--muted); }
   </style>
 </head>
 <body>
   <main>
     <section class="intro">
       <!-- [수정] 이름과 직무 한 줄 소개 -->
-      <h1>홍길동</h1>
-      <p class="role">아이디어를 쓰기 쉬운 서비스로 만드는 웹 기획자</p>
+      <h1>Ryan Lee</h1>
+      <p class="role">CFD 투자자</p>
 
       <!-- [수정] 이메일, 전화번호, 링크 주소 (href 값) -->
       <nav class="links" aria-label="연락처와 링크">
-        <a class="button primary" href="mailto:hello@example.com">이메일 보내기</a>
+        <a class="button primary" href="mailto:chadols79@gmail.com">이메일 보내기</a>
         <a class="button" href="tel:010-0000-0000">전화하기</a>
         <a class="button" href="https://example.com/github">GitHub</a>
         <a class="button" href="https://example.com/blog">블로그</a>
@@ -118,19 +114,15 @@
 
     <section aria-labelledby="work-title">
       <h2 id="work-title">하는 일</h2>
-      <!-- [수정] 카드 3개의 제목과 설명 -->
+      <!-- [수정] 하는 일 카드: <li>를 복사하면 카드가 늘어납니다 -->
       <ul class="cards">
         <li>
-          <h3>서비스 기획</h3>
-          <p>사용자의 불편을 듣고, 꼭 필요한 기능부터 정리합니다.</p>
+          <h3>CFD 투자</h3>
+          <p>골드(Gold)와 나스닥100(Nas100)에 주로 투자합니다.</p>
         </li>
         <li>
-          <h3>웹 페이지 제작</h3>
-          <p>휴대폰과 PC 어디서나 보기 편한 페이지를 만듭니다.</p>
-        </li>
-        <li>
-          <h3>콘텐츠 정리</h3>
-          <p>복잡한 내용을 누구나 이해할 수 있는 글로 다듬습니다.</p>
+          <h3>리츠 투자</h3>
+          <p>부동산에 투자하는 리츠(REITs)에 투자합니다.</p>
         </li>
       </ul>
     </section>
